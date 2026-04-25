@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Ujian Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay">
+        <div class="overlay-content">
+            <h1>Selamat Berjuang! 🚀</h1>
+            <p>Berikan yang terbaik, kejujuran adalah kunci kesuksesan.</p>
+            <input type="text" id="userName" placeholder="Masukkan Nama Lengkap" required>
+            <button id="btnStart">Mulai Ujian</button>
+        </div>
+    </div>
+
+    <div id="exam-container" class="hidden">
+        <header>
+            <div id="timer">Sisa Waktu: 30:00</div>
+            <div id="user-display"></div>
+        </header>
+
+        <form id="quizForm">
+            <div id="questions-pg">
+                <h3>I. Pilihan Ganda</h3>
+                </div>
+
+            <div id="questions-essay">
+                <h3>II. Soal Essay</h3>
+                </div>
+
+            <button type="submit" id="submitBtn">Selesai & Kirim</button>
+        </form>
+    </div>
+
+    <div id="result-container" class="hidden">
+        <h2>Ujian Selesai!</h2>
+        <div id="score-display"></div>
+        <p>Jawaban Anda telah terkirim ke sistem.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
